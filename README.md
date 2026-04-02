@@ -6,7 +6,7 @@ FinanceIQ is a personal finance tracking dashboard built with React and TypeScri
 
 ## Live Preview
 
-_(placeholder URL)_
+https://finance-pro-snowy.vercel.app/
 
 ## Feature Highlights
 
